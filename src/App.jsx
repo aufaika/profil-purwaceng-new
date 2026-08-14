@@ -114,7 +114,7 @@ const IconPhone = () => (
 );
 
 function App() {
-  const waNumber = "62853250444407";
+  const waNumber = "6285325044407";
   const mapsLink =
     "https://www.google.com/maps/search/?api=1&query=warung+bff+basecamp+gunung+bismo+via+sikunang";
   const [activeSection, setActiveSection] = useState("beranda");
