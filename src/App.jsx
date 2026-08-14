@@ -114,7 +114,7 @@ const IconPhone = () => (
 );
 
 function App() {
-  const waNumber = "6281234567890"; // Ganti dengan nomor WA UMKM
+  const waNumber = "6281234567890";
   const mapsLink =
     "https://www.google.com/maps/search/?api=1&query=warung+bff+basecamp+gunung+bismo+via+sikunang";
   const [activeSection, setActiveSection] = useState("beranda");
@@ -148,11 +148,16 @@ function App() {
       <nav className="navbar">
         <div className="nav-container">
           <div className="nav-logo">
-            <div className="img-placeholder logo-placeholder">[LOGO]</div>
+            <img
+              src="/logo.png"
+              alt="Logo BFF Food"
+              className="logo-placeholder"
+              style={{ objectFit: "contain" }}
+            />
             <span className="logo-text">
-              KUB
+              BFF
               <br />
-              MAJU MAKMUR
+              FOOD
             </span>
           </div>
           <div className="nav-links">
@@ -201,7 +206,7 @@ function App() {
             <br />
             Purwaceng
             <br />
-            <span className="hero-highlight">Asli Dieng</span>
+            <span className="hero-highlight">Asli dataran tinggi Dieng</span>
           </h1>
           <p>
             Hangat alami dari dataran tinggi Dieng, dibuat dengan bahan pilihan
@@ -214,24 +219,35 @@ function App() {
       <section id="tentang" className="about-section">
         <div className="about-container">
           <div className="about-image">
-            <div className="img-placeholder large-placeholder">
-              [FOTO KUB BERSAMA]
-            </div>
+            <img
+              src="/foto-bersama.jpg"
+              alt="Foto Bersama Tim BFF Food"
+              className="large-placeholder"
+              style={{
+                objectFit: "cover",
+                width: "100%",
+                height: "450px",
+                borderRadius: "8px",
+              }}
+            />
           </div>
           <div className="about-text">
             <h4>Tentang</h4>
-            <h2>KUB Maju Makmur</h2>
+            <h2>BFF FOOD</h2>
             <p>
-              KUB Maju Makmur merupakan kelompok usaha masyarakat Desa Sikunang,
-              Kecamatan Kejajar, Kabupaten Wonosobo yang mengolah purwaceng
-              menjadi minuman herbal berkualitas. Kami berkomitmen untuk
-              mendukung pemberdayaan ekonomi masyarakat desa dan menghadirkan
-              produk alami dari Dieng untuk Anda.
+              Kisah kami bermula dari pengalaman almarhum Mbah Mubasir yang
+              sembuh dari sakit perut setelah mengunyah daun purwaceng.
+              Menyadari khasiat luar biasa tersebut, keluarga kami mulai
+              membudidayakannya. Usaha ini diwariskan turun-temurun dari Mbah
+              Hj. Warso dan Mbah Partono, ke Mbah Mubasir, Pak Hariyanto, hingga
+              kini diteruskan oleh Bapak Rohman di bawah nama BFF. Berawal dari
+              tradisi keluarga, kualitas purwaceng kami kini telah dipercaya dan
+              bermitra dengan perusahaan besar seperti PT Sido Muncul.
             </p>
             <div className="about-features">
               <div className="feature-item">
                 <div className="bullet-point"></div>
-                <span>Bahan Baku Lokal Dieng</span>
+                <span>Bahan Baku Lokal dataran tinggi Dieng</span>
               </div>
               <div className="feature-item">
                 <div className="bullet-point"></div>
@@ -248,9 +264,7 @@ function App() {
 
       {/* MENGENAL PURWACENG SECTION */}
       <section className="mengenal-section">
-        <div className="mengenal-bg-placeholder img-placeholder">
-          [BACKGROUND DAUN ALAM]
-        </div>
+        <div className="mengenal-bg-placeholder img-placeholder"></div>
         <div className="mengenal-container">
           <div className="mengenal-text">
             <h2>
@@ -259,15 +273,32 @@ function App() {
               Purwaceng
             </h2>
             <p>
+              Hangat alami dari dataran tinggi Dieng, dibuat dengan bahan
+              pilihan untuk kesejukan dan kebugaran Anda.
+              <br />
+              <br />
               Purwaceng (Pimpinella pruatjan Molk.) adalah tanaman herbal khas
               dataran tinggi Dieng yang telah lama digunakan sebagai minuman
               tradisional. Kini, purwaceng diolah menjadi minuman serbuk praktis
-              dengan cita rasa khas dan manfaat alami.
+              dengan cita rasa khas dan manfaat alami dan bisa diminum oleh
+              semua kalangan.
+              <br />
+              <br />
             </p>
           </div>
           <div className="mengenal-images">
-            <div className="img-placeholder box-placeholder">[TANAMAN 1]</div>
-            <div className="img-placeholder box-placeholder">[TANAMAN 2]</div>
+            <img
+              src="/tanaman1.jpg"
+              alt="Tanaman Purwaceng 1"
+              className="box-placeholder"
+              style={{ objectFit: "cover" }}
+            />
+            <img
+              src="/tanaman2.jpg"
+              alt="Tanaman Purwaceng 2"
+              className="box-placeholder"
+              style={{ objectFit: "cover" }}
+            />
           </div>
         </div>
       </section>
@@ -279,41 +310,50 @@ function App() {
           <h2>Katalog Produk</h2>
           <div className="title-line"></div>
         </div>
-        <div className="product-grid">
-          {/* Card 1 */}
+
+        <div
+          className="product-grid"
+          style={{
+            gridTemplateColumns: "repeat(auto-fit, minmax(300px, 1fr))",
+            maxWidth: "1000px",
+          }}
+        >
           <div className="product-card">
-            <div className="img-placeholder product-img">[PRODUK 1]</div>
+            <img
+              src="/Purwaceng-Kering.jpg"
+              alt="Purwaceng Kering"
+              className="product-img"
+              style={{ objectFit: "cover" }}
+            />
             <div className="product-info">
-              <h3>Purwaceng Original</h3>
+              <h3>Purwaceng Kering</h3>
               <p className="weight">100 gram</p>
-              <p className="price">Rp35.000</p>
             </div>
           </div>
-          {/* Card 2 */}
+
           <div className="product-card">
-            <div className="img-placeholder product-img">[PRODUK 2]</div>
+            <img
+              src="/Serbuk-Purwaceng-Original.jpg"
+              alt="Serbuk Purwaceng Original"
+              className="product-img"
+              style={{ objectFit: "cover" }}
+            />
             <div className="product-info">
-              <h3>Purwaceng Jahe</h3>
+              <h3>Serbuk Purwaceng Original</h3>
               <p className="weight">100 gram</p>
-              <p className="price">Rp38.000</p>
             </div>
           </div>
-          {/* Card 3 */}
+
           <div className="product-card">
-            <div className="img-placeholder product-img">[PRODUK 3]</div>
+            <img
+              src="/Serbuk-Purwaceng-Ekstrak.jpg"
+              alt="Serbuk Purwaceng Ekstrak"
+              className="product-img"
+              style={{ objectFit: "cover" }}
+            />
             <div className="product-info">
-              <h3>Purwaceng Gula Aren</h3>
+              <h3>Serbuk Purwaceng Ekstrak</h3>
               <p className="weight">100 gram</p>
-              <p className="price">Rp38.000</p>
-            </div>
-          </div>
-          {/* Card 4 */}
-          <div className="product-card">
-            <div className="img-placeholder product-img">[PRODUK 4]</div>
-            <div className="product-info">
-              <h3>Paket Hemat</h3>
-              <p className="weight">250 gram</p>
-              <p className="price">Rp85.000</p>
             </div>
           </div>
         </div>
@@ -330,7 +370,7 @@ function App() {
             <p>
               Bahan Baku
               <br />
-              Lokal Dieng
+              Lokal dataran tinggi Dieng
             </p>
           </div>
           <div className="why-item">
@@ -370,20 +410,9 @@ function App() {
             <p>
               Cocok sebagai
               <br />
-              Oleh-oleh Dieng
+              Oleh-oleh dataran tinggi Dieng
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* GALERI SECTION */}
-      <section id="galeri" className="gallery-section">
-        <h2>Galeri Kegiatan & Produk</h2>
-        <div className="gallery-grid">
-          <div className="img-placeholder gallery-img">[GALERI 1]</div>
-          <div className="img-placeholder gallery-img">[GALERI 2]</div>
-          <div className="img-placeholder gallery-img">[GALERI 3]</div>
-          <div className="img-placeholder gallery-img">[GALERI 4]</div>
         </div>
       </section>
 
@@ -410,14 +439,22 @@ function App() {
             </a>
           </div>
           <div className="map-image-container">
-            <div className="img-placeholder map-placeholder">
-              [FOTO TOKO / PETA]
-            </div>
+            <img
+              src="/peta-bismo.jpg"
+              alt="Peta Lokasi Basecamp Gunung Bismo"
+              className="map-placeholder"
+              style={{
+                objectFit: "cover",
+                width: "100%",
+                height: "250px",
+                borderRadius: "8px",
+              }}
+            />
           </div>
           <div className="contact-card">
             <h3>Hubungi Kami</h3>
             <p className="contact-row">Telepon: 0812-3456-7890</p>
-            <p className="contact-row">Instagram: @kub_maju_makmur</p>
+            <p className="contact-row">Instagram: @bff_food</p>
             <a
               href={`https://wa.me/${waNumber}`}
               target="_blank"
@@ -432,22 +469,31 @@ function App() {
 
         <div className="footer-bottom">
           <div className="footer-logo">
-            <div className="img-placeholder logo-placeholder-small">[LOGO]</div>
+            <img
+              src="/logo.png"
+              alt="Logo BFF Food"
+              className="logo-placeholder-small"
+              style={{
+                objectFit: "contain",
+                backgroundColor: "transparent",
+                border: "none",
+              }}
+            />
             <span>
-              KUB
+              BFF
               <br />
-              MAJU MAKMUR
+              FOOD
             </span>
           </div>
           <div className="footer-tagline">
             <p>
-              <strong>Minuman Purwaceng Asli Dieng</strong>
+              <strong>Minuman Purwaceng Asli dataran tinggi Dieng</strong>
               <br />
               Hangat alami dari dataran tinggi untuk Anda.
             </p>
           </div>
           <div className="footer-social-copy">
-            <p>© 2026 KUB Maju Makmur. All rights reserved.</p>
+            <p>© 2026 BFF FOOD. All rights reserved.</p>
           </div>
         </div>
       </footer>
